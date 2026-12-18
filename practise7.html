@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    margin: 0;
+    background-color: lightblue;
+}
+header{
+    text-align: center;
+    background-color: lightgreen;
+    padding: 20px;
+    color: white;
+}
+header p{
+    color: black;
+}
+nav{
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 10px;
+}
+.section{
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 30px;
+}
+img{
+    padding: 20px;
+    box-shadow: 10px 10px 7px gray;
+    border-radius: 50px;
+}
+.section h3{
+    font-style: italic;
+    font-size: 40px;
+}
+.section p{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+@media(min-width:600px){
+    .main{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media(min-width:900px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>Welcome to Responsive Web Design
+    <p>We have completed Responsive Web Design for Mobile,Table and Desktop</p>
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contact</a>
+     </nav>
+     <main>
+        <div class="main">
+            <div class="section">
+                <img src="https://picsum.photos/200/300/?blur`" alt="">
+                <h3> Lorem Picsum</h3>
+                <p>Get the same random image every time based on a seed, by adding /seed/{seed} to the start of the url.</p>
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/id/237/200/300" alt="">
+                <h3>Dog</h3>
+                <p>Dog is so cute🥰</p>
+            </div>
+            <div class="section">
+                <img src="https://picsum.photos/200/300" alt="">
+                <h3>Mountain</h3>
+                <p>Get the same random image every time based on a seed, by adding /seed/{seed} to the start of the url.</p>
+            </div>
+        </div>
+     </main>
+     <footer>
+        <p>Copy right college students made this project.Adress KLE Campus 1st year 2nd semester BCA section students</p>
+     </footer>
+</body>
+</html>
